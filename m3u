@@ -608,14 +608,16 @@ https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/chunks.m3u8?lb_backend_hint=6
 
 El PATO DARWING
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/1c/f1/73/1cf1735682d9bf181a4320686c2083df.jpg",El Pato Darkwing
+https://dl.dropbox.com/s/69l9zrtxtbl4gjr/street_fighter.m3u
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/356.m3u8
 
-LA PANTERA ROSA
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/originals/40/35/fd/4035fd50756c96bc668643c98f246ef3.png",La Pantera Rosa
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8
+Los Caballeros Zaga Full
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcIL0as0sYrqF-8E8VS4XuxnwuwoaJIL113ULJo1NA04013NSaU69-3XU&s=10",Los Caballeros Zaga
+https://dl.dropbox.com/s/hb1n5n2go7a4z69/SAGA%20DE%20CABALLEROS%20DEL%20ZODIACO.M3U
 
 LOS CABALLEROS DEL ZODIACO
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/oCtmg7vY9geQT3jEmvAsKS5Wjbr.png",Caballeros del Zodiaco
+https://jmp2.uk/plu-680ba8c3a48b3ead0db701cc.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/100.m3u8
 
 CANAL LMS
@@ -648,7 +650,6 @@ http://45.5.117.188:8000/play/a01n/index.m3u8
 
 NICK JR.
 #EXTINF:-0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Nick_Jr._logo_2023.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" ,NICK JR.
-
 http://181.119.93.83:8000/play/a14r
 
 LOOLOO KIDS
@@ -756,6 +757,7 @@ https://live20.bozztv.com/giatv/giatv-dball/dball/chunks.m3u8
 
 DRAGON BALL Z
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Dragon_Ball_Z_Logo_A.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Dragon Ball Z
+https://jmp2.uk/plu-68e8fd7c3ede4398bc69af93.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/307.m3u8
 
 DRAGON BALL GT
@@ -764,6 +766,7 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/303.m3u8
 
 DRAGON BALL SUPER 
 #EXTINF:-1 tvg-id="" tvg-name="24/7 | DRAGON BALL Z: EL EMPERADOR FREEZER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Dragon_Ball_Super.png/1280px-Dragon_Ball_Super.png" group-title="24/7",24/7 | DRAGON BALL SUPER
+https://dl.dropbox.com/s/u3frkkedhcf18zf/dragon_ball_saga.m3u
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/305.m3u8
 
 DRAGON BALL SUPER OP 2
@@ -776,6 +779,7 @@ http://45.130.161.15:8000/play/a01u/index.m3u8
 
 DRAGON BALL TV
 #EXTINF:-1 tvg-id="" tvg-name="24/7 | DRAGON BALL Z: EL EMPERADOR FREEZER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Dragon_Ball_Super.png/1280px-Dragon_Ball_Super.png" group-title="24/7",24/7 | GOKU TV
+https://jmp2.uk/plu-685a996c7c4f2ad40cb4f276.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/301.m3u8
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCANALES VARIADOS PELICULASXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
