@@ -98,11 +98,7 @@ https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 
 CNN ESP.
 #EXTINF:-1 tvg-id="CNN" tvg-chno="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Cnn_logo_red_background.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original¨ group-title="NEWS",CNN ESPAÑOL
-http://191.97.62.126:9000/play/a0l7/index.m3u8
-http://181.78.106.127:5000/play/ca019/index.m3u8
-http://199.188.103.176:8000/play/a099/index.m3u8
-http://130.94.110.130:8000/play/a0kw/index.m3u8
-http://181.78.9.204:8000/play/a02p/index.m3u8
+http://38.56.111.14:8000/play/a00n/index.m3u8
 
 
 
@@ -249,6 +245,8 @@ https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/chunks.m3u8
 
 FX
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/FX_International_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" , FX 
+http://38.56.111.14:8000/play/a00i/index.m3u8
+http://200.24.131.229:18080/play/a0uy/index.m3u8
 http://181.78.82.130:8000/play/a0ef/index.m3u8
 
 NEXT 
@@ -428,6 +426,7 @@ https://telecine-pelimex-1-eu.xiaomi.wurl.tv/2000.m3u8
 
 DE PELICULA
 #EXTINF:-1 tvg-id="de.pelicula.mx" tvg-name="CINE | DE PELÍCULA" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/de_pelicula-mediano.png" group-title="CINE PREMIUM",CINE | DE PELÍCULA
+http://38.56.111.14:8000/play/a016/index.m3u8
 http://181.78.106.127:5000/play/ca073/index.m3u8
 http://45.5.118.139:8000/play/a06i/index.m3u8
 
@@ -493,18 +492,22 @@ http://38.224.22.255:8000/play/a032/index.m3u8
 
 UNIVERSAL CINEMA ESTE
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Universal_Cinema_2021.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original", UNIVERSAL CINEMA ESTE HD
+http://38.56.111.14:8000/play/a046/index.m3u8
 http://45.130.161.15:8000/play/a038/index.m3u8
 
 UNIVERSAL COMEDY
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh7VC0daZr0i_BQ-6l4ssfcPUNFldF60UbUnRaKqxCcA&s=10", UNIVERSAL COMEDY HD
+http://38.56.111.14:8000/play/a047/index.m3u8
 http://45.130.161.15:8000/play/a03j/index.m3u8
 
 UNIVERSAL CRIME
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvcable/images/1/19/UniversalCrime.png/revision/latest?cb=20240130201708&path-prefix=es", UNIVERSAL CRIME HD
+http://38.56.111.14:8000/play/a048/index.m3u8
 http://45.130.161.15:8000/play/a03i/index.m3u8
 
 UNIVERSAL PREMIERE
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXdfx8smNktkeJLIf5gtRTpU60o5EHqLI0lnZnO5DkRg&s=10", UNIVERSAL PREMIERE HD
+http://38.56.111.14:8000/play/a049/index.m3u8
 http://45.130.161.15:8000/play/a03f/index.m3u8
 
 UNIVERSAL PREMIERE O
@@ -513,10 +516,12 @@ http://45.130.161.15:8000/play/a03g/index.m3u8
 
 UNIVERSAL REALITY
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvcable/images/f/f5/UniversalReality.png/revision/latest?cb=20240130202326&path-prefix=es", UNIVERSAL REALITY HD
+http://38.56.111.14:8000/play/a04a/index.m3u8
 http://45.130.161.15:8000/play/a03h/index.m3u8
 
 UNIVERSAL
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Universal
+http://38.56.111.14:8000/play/a03l/index.m3u8
 http://45.130.161.15:8000/play/a04b/index.m3u8
 
 FMH FAMILY
@@ -865,6 +870,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/pantallaclasics/chunks.m3u8
 
 RETRO TV
 #EXTINF:-1 tvg-id="RetroTv.mx" tvg-logo="https://image.winudf.com/v2/image1/cmV0cm8udHZvbmxpbmUyMDIzX3NjcmVlbl8wXzE3MDQ3MjU5NTZfMDc2/screen-0.jpg?fakeurl=1&type=.jpg", Retro Tv
+https://stream.enlineatv.net/hls/retrotv/4_5/index.m3u8?tkn=2240751068
 https://stream.enlineatv.net/hls/retrotv/index.m3u
 https://live20.bozztv.com/akamaissh101/ssh101/retrotvcr2025/playlist.m3u8
 
