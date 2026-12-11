@@ -716,6 +716,7 @@ http://181.78.21.171:8000/play/a04i/index.m3u8
 
 STAR
 #EXTINF:-1 tvg-id="" tvg-name="STAR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/15/Star_Channel.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original", STAR Channel
+http://200.110.169.127:8000/play/a07n/index.m3u8
 http://181.78.21.171:8000/play/a08t/index.m3u8
 
 
