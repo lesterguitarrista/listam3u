@@ -740,7 +740,7 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/307.m3u8
 
 DRAGON BALL GT
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7f/Dragon_Ball_GT_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Dragon Ball GT
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/303.m3u8
+https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
 
 DRAGON BALL SUPER 
 #EXTINF:-1 tvg-id="" tvg-name="24/7 | DRAGON BALL Z: EL EMPERADOR FREEZER" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Dragon_Ball_Super.png/1280px-Dragon_Ball_Super.png" group-title="24/7",24/7 | DRAGON BALL SUPER
@@ -765,7 +765,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXCANALES VARIADOS PELICULASXXXXXXXXXX
 Canal 5 Mexico
 #EXTINF:-1 tvg-id="Canal5.mx" tvg-name="Canal5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Canal_5_2016.svg/1200px-Canal_5_2016.svg.png" group-title="MEXICO" , Canal 5 
 http://45.186.106.194:9999/play/a06q/index.m3u8
-http://167.249.23.102:8000/play/a0hv/index.m3u8
+
 
 Distrito Comedia
 #EXTINF:-1 tvg-id="Distrito Comedia" tvg-logo"https://upload.wikimedia.org/wikipedia/commons/0/09/Logo_Distrito_Comedia.png" group-title="Comedia" , Distrito Comedia
@@ -776,7 +776,7 @@ http://190.108.80.138:8000/play/a0gd/index.m3u8
 Claro Cinema
 #EXTINF:-1 tvg-id="Clarocinema.gt" tvg-logo"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXy-WGi8wsE2igDpEwm1BYAGlOKHnBbjBzfQ&s" ,Claro cinema
 http://181.66.249.246:8000/play/a03n/index.m3u8
-http://45.190.184.79:5800/play/a03u/index.m3u8
+
 
 
 CANAL CLARO
@@ -898,63 +898,45 @@ https://mitv.getstreamhosting.com:1936/live/live/chunklist_w1917734841.m3u8
 HBO FAMILY 
 #EXTINF:0 type="stream" channelId="-1" name="HBO FAMILY" group="CINE & SERIES" logo="https://i.ibb.co/88mbrNn/HBOFAMILY.jpg",  HBO FAMILY
 http://148.227.219.186:3000/play/a00p/index.m3u8
-http://200.108.187.214:8000/play/a0cu/index.m3u8
-http://190.233.81.191:8000/play/a09e/index.m3u8
-http://45.5.118.139:8000/play/a0l5/index.m3u8
-http://200.62.239.170:830/play/a00q/index.m3u8
-http://138.121.113.175:8000/play/a081/index.m3u8
-http://181.78.50.91:8000/play/a00p/index.m3u8
 
 
 SPACE
 #EXTINF:-1 tvg-id="space.mx" tvg-name="CINE | SPACE NORTE" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/640px-SpaceLogo.svg.png" group-title="CINE PREMIUM",CINE | SPACE NORTE
 http://200.108.187.214:8000/play/a0cg/index.m3u8
-http://45.188.229.33:8000/play/a1jg/index.m3u8
-http://200.62.239.170:830/play/a06g/index.m3u8
-http://138.121.113.175:8000/play/a05m/index.m3u8
-http://181.78.74.146:18000/play/a02u
-http://190.60.52.28:5001/play/a0ap/index.m3u8
+
 
 HBO
 #EXTINF:-1 tvg-id="hbo.mx" tvg-name="CINE | HBO HD" tvg-logo="https://assets.stickpng.com/images/6132214100feb70004beb7ca.png" group-title="CINE PREMIUM",CINE | HBO HD
-http://45.5.118.139:8000/play/a0l2/index.m3u8
-http://200.62.239.170:830/play/a07w/index.m3u8
+http://38.95.86.246:61400/play/a067/index.m3u8
 
 
 
 HBO PLUS
-#EXTINF:-1,067 tvg-id="" tvg-name="HBO HD" tvg-logo="https://archive.org/download/1684938017100/1684938017100.png", HBO Plus HD
-http://45.5.118.139:8000/play/a0l4/index.m3u8
-http://190.14.10.19:16000/play/a042/index.m3u8
+#EXTINF:-1 tvg-logo="https://archive.org/download/1684938017100/1684938017100.png", HBO Plus HD
+http://38.95.86.246:61400/play/a069/index.m3u8
 
 
 WARNER ENG AND SPA
 #EXTINF:-1 tvg-id="" tvg-name="Warner Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Warner_Channel_logo.png" group-title="",Warner Channel 
 http://38.224.22.255:8000/play/a07b/index.m3u8
-http://45.167.1.138:8000/play/a03q
-http://181.65.155.51:8000/play/a0ft/index.m3u8
-http://190.14.10.19:16000/play/a06m/index.m3u8?hls
-
 
 
 HB2
 #EXTINF:-1 tvg-id="hbo.2.mx" tvg-name="CINE | HBO 2 HD" tvg-logo="https://4.bp.blogspot.com/-ycplsXvYhGY/W6lpwe5KAwI/AAAAAAAAAJ4/DD8JFcw3B-8w2ExQIgpIZRwODSZrWMaJQCPcBGAYYCw/s1600/hbo2.png" group-title="CINE PREMIUM",CINE | HBO 2 HD
-http://45.5.118.139:8000/play/a00c/index.m3u8
+http://38.95.86.246:61400/play/a068/index.m3u8
 
 
 HBO MUNDI
 #EXTINF:-1 tvg-id="hbo.mundi.mx" tvg-name="CINE | HBO MUNDI HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/1200px-HBO_Mundi.svg.png" group-title="CINE PREMIUM",CINE | HBO MUNDI HD
 http://200.108.187.214:8000/play/a0jj/index.m3u8
-http://181.65.191.173:8069/play/a0az
+
 
 
 HBO XTREME
 #EXTINF:-1 tvg-id="Maxprime.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/1280px-HBO_Xtreme.svg.png" ,HBO XTREME
 http://148.227.219.186:3000/play/a065/index.m3u8
-http://190.233.81.191:8000/play/a0c7/index.m3u8
-http://45.5.118.139:8000/play/a0l6/index.m3u8
-http://200.62.239.170:830/play/a064/index.m3u8
-http://181.119.215.61:8000/play/a0l6/index.m3u8?hls
+http://38.95.86.246:61400/play/a06b/index.m3u8
+
 
 
 Dragon Ball Z & Películas Completas
