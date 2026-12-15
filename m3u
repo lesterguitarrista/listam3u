@@ -255,7 +255,7 @@ https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 
 Nexxo
 #EXTINF:0 type="favorites" channelId="-1" group="Dominican Republic" logo="https://i.imgur.com/2OpCxa6.png", Nexxo TV 
-https://cdn3.streamgato.us:3938/live/nexxotvlive.m3u8
+https://edge.essastream.com/nexxontv/tracks-v1a1/mono.m3u8
 
 BAYRES TV
 #EXTINF:-1 tvg-id="BayresTV.ar" tvg-logo="https://i0.wp.com/directostv.teleame.com/wp-content/uploads/2017/10/Bayres-TV-en-vivo-Online-.png?resize=696%2C392&ssl=1",Bayres TV (720p)
