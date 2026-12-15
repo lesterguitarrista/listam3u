@@ -455,9 +455,7 @@ http://45.5.118.139:8000/play/a04g/index.m3u8
 
 SONY CHANNEL
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png", SONY 
-http://45.5.118.139:8000/play/a0hp/index.m3u8
-http://190.60.39.221:8000/play/a070/index.m3u8
-http://45.172.92.111:8000/play/a00y/index.m3u8u?hls
+http://138.121.15.230:9002/SONY/index.m3u8
 
 
 GOLDEN
