@@ -548,33 +548,12 @@ FMH KIZZT
 #EXTINF:-1 tvg-id="FMH" tvg-logo="https://fmh.la/img/logo_kizzi.png" , FMH KIZZT
 http://181.78.21.171:8000/play/a09d/index.m3u8
 
-MEMORIAS CLASICC
-#EXTINF:-1 tvg-id="FMH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9EzsRlj_9VTP6E411fbmAJkT3wgoN4BrawLi2l9UAbQ&s=10" , MEMORIAS CLASICC
-http://190.60.39.221:8000/play/a020/index.m3u8
-
-MEMORIAS SERIES
-#EXTINF:-1 tvg-id="FMH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLRHU-DLk2PF37F_ajMNrwCjdCjGKQpazKJp2H-MdXwg&s=10" , MEMORIAS SERIES 
-http://190.60.39.221:8000/play/a025/index.m3u8
-
-MEMORIAS FILM
-#EXTINF:-1 tvg-id="FMH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY4up0H-6nnx-SMdE_vYghfh7806sOr4Kl0cQSpl2kMw&s=10" , MEMORIAS FILM
-http://190.60.39.221:8000/play/a022/index.m3u8
-
-MEMORIAS TOONS
-#EXTINF:-1 tvg-id="FMH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6QZL-IQ_krIZ6AoAs08sZ94IYg8K5JZAShwoyXDvPlQ&s=10" , MEMORIAS TOONS
-http://190.60.39.221:8000/play/a026/index.m3u8
-
-MEMORIAS POP
-#EXTINF:-1 tvg-id="FMH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeCFDT1WbDqnhfecKomGtRC3W2jDS-bZzz8RQcopUDyA&s=10" , MEMORIAS POP
-http://190.60.39.221:8000/play/a023/index.m3u8
-
-
 BITME
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/BitMe_logo.svg/1280px-BitMe_logo.svg.png", BITME
 http://138.59.177.78:9999/play/a00l/index.m3u8
 
 
-para mas  >  http://168.228.44.241:9997/playlist.m3u8
+para mas  >  
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXxxMUSICA LESTERxxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 TELE FLIX GT
@@ -670,9 +649,7 @@ http://190.60.46.228:8888/play/a01e/index.m3u8
 
 CARTOONITO
 #EXTINF:-1 tvg-id="" tvg-logo="", CARTOONITO
-http://186.148.178.211:8192/play/a03g/index.m3u8
-http://200.62.239.170:830/play/a09c/index.m3u8
-http://190.60.36.103:8000/play/a08h/index.m3u8
+http://38.95.86.246:61400/play/a013/index.m3u8
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXxxOTROSxxXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
@@ -721,6 +698,7 @@ http://181.78.21.171:8000/play/a08t/index.m3u8
 
 SPACE
 #EXTINF:-1 group-title="-" tvg-logo="https://p7.hiclipart.com/preview/16/901/103/space-logo-television-channel-esporte-interativo-space.jpg" ,SPACE 75
+http://38.95.86.246:61400/play/a05i/index.m3u8
 http://167.249.23.102:8000/play/SPACE/index.m3u8
 http://200.62.239.170:830/play/a06g/index.m3u8
 https://i2iptvi2.interos.com.co/play/a0c3/index.m3u8
