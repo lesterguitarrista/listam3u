@@ -614,7 +614,7 @@ http://181.119.93.83:8000/play/a127
 http://45.166.93.156:9999/play/a0f3/index.m3u8
 
 PLIM PLIM TV
-#EXTINF:-1 tvg-logo=¨https://foros.forounivers.com/uploads/monthly_2024_02/large.PlimPlimTV.png.7ac3106baf391b06e8ea24798f9a5968.png¨, Plim Plim TV
+#EXTINF:-1 tvg-logo="https://imgs.search.brave.com/5ylcVKS-OZsF70DsHacXwvolhlhUkvkqws7mQCXsJs0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pY29u/bG9nb3ZlY3Rvci5j/b20vdXBsb2Fkcy9p/bWFnZXMvMjAyNi8w/NS9sZy02YTEyMzhk/NWM4ZDNmLVBsaW0t/UGxpbS53ZWJw", Plim Plim TV
 http://45.188.229.33:8000/play/a1kq/index.m3u8
 http://130.94.110.130:8000/play/a0ok/index.m3u8
 http://199.188.103.176:8000/play/a0fj/index.m3u8
