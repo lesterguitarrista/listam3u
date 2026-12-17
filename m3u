@@ -559,7 +559,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXxxMUSICA LESTERxxXXXXXXXXXXXXXXXXXXXXX
 
 TELE FLIX GT
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_FLIX_TV.png/1200px-Logo_FLIX_TV.png", TELE FLIX
-http://200.35.176.154:8000/play/a04r/index.m3u8
+http://45.228.234.101:9000/play/a0od/index.m3u8
 
 SANCRIS VISION
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZI8aocojhVOp1U8SoJI4bsP28CCxsXa4vg&s", SANCRIS VISION
@@ -582,12 +582,12 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 Los Simpsons 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fWK0D1DX/24-7-thesimpsons.jpg" group-title="Mas Series 🧟",Los Simpsons | Classicos (LATAM)
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/635.m3u8
+http://45.228.234.101:9000/play/a0oe/index.m3u8
 https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/chunks.m3u8?lb_backend_hint=6
 
 El PATO DARWING
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/1c/f1/73/1cf1735682d9bf181a4320686c2083df.jpg",El Pato Darkwing
-https://dl.dropbox.com/s/69l9zrtxtbl4gjr/street_fighter.m3u
+http://45.228.234.101:9000/play/a0oi/index.m3u8
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/356.m3u8
 
 Los Caballeros Zaga Full
@@ -629,7 +629,7 @@ http://45.5.117.188:8000/play/a01n/index.m3u8
 
 NICK JR.
 #EXTINF:-0 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Nick_Jr._logo_2023.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" ,NICK JR.
-http://181.119.93.83:8000/play/a14r
+http://190.61.101.11:7050/play/a092/index.m3u8
 
 LOOLOO KIDS
 #EXTINF:-1 tvg-id="ES5000001CS" tvg-logo="https://i.postimg.cc/4xQ4qsG2/loo.jpg" group-title="Animados | Variado",LooLoo Kids NIENKE
